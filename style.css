@@ -1,0 +1,144 @@
+/* Make top Streamlit header transparent */
+[data-testid="stHeader"] {
+    background: transparent !important;
+}
+
+/* Soft modern app background */
+.stApp {
+    background: linear-gradient(135deg, #f3f6ff 0%, #eaefff 45%, #fdf2ff 100%);
+}
+
+/* Page width & spacing */
+.block-container {
+    padding-top: 2.2rem;
+    padding-bottom: 4.5rem;
+    max-width: 1120px;
+}
+
+/* Main Title gradient */
+h1 {
+    background: linear-gradient(90deg, #4338ca, #7c3aed, #db2777);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 800 !important;
+    letter-spacing: -0.6px;
+}
+
+/* Hide Streamlit heading chain-link icon */
+h1 a, h2 a, h3 a {
+    display: none !important;
+}
+
+/* Stylish section headings */
+h2 {
+    font-size: 1.18rem !important;
+    font-weight: 700 !important;
+    color: #1e1b4b !important;
+    border-left: 4px solid #6366f1;
+    padding-left: 10px;
+    margin-top: 0.4rem !important;
+}
+
+/* Floating glassmorphic cards for columns */
+[data-testid="stColumn"] {
+    background: rgba(255, 255, 255, 0.88);
+    backdrop-filter: blur(12px);
+    padding: 1.5rem !important;
+    border-radius: 20px;
+    border: 1px solid rgba(99, 102, 241, 0.16);
+    box-shadow: 0 10px 28px rgba(79, 70, 229, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+[data-testid="stColumn"]:hover {
+    box-shadow: 0 14px 34px rgba(79, 70, 229, 0.13);
+}
+
+/* ATS Score Metric card */
+[data-testid="stMetric"] {
+    background: linear-gradient(135deg, #eef2ff, #faf5ff);
+    padding: 1rem 1.2rem;
+    border-radius: 16px;
+    border: 1px solid rgba(99, 102, 241, 0.25);
+}
+
+/* Gradient Progress Bar */
+[data-testid="stProgress"] > div > div > div > div {
+    background: linear-gradient(90deg, #4f46e5, #a855f7, #ec4899) !important;
+    border-radius: 999px !important;
+}
+
+/* Buttons - Gradient & hover lift */
+div.stButton > button {
+    background: linear-gradient(90deg, #4f46e5, #7c3aed, #9333ea);
+    color: white !important;
+    border: none !important;
+    border-radius: 14px !important;
+    font-weight: 600 !important;
+    padding: 0.7rem 1.5rem !important;
+    box-shadow: 0 6px 18px rgba(79, 70, 229, 0.28);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+div.stButton > button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 26px rgba(124, 58, 237, 0.42);
+}
+
+/* Download button */
+div.stDownloadButton > button {
+    background: linear-gradient(90deg, #059669, #10b981);
+    color: white !important;
+    border: none !important;
+    border-radius: 12px !important;
+    font-weight: 600 !important;
+    box-shadow: 0 4px 14px rgba(16, 185, 129, 0.28);
+}
+
+/* Input boxes & text areas */
+.stTextInput input,
+.stTextArea textarea {
+    background-color: #ffffff !important;
+    border-radius: 12px !important;
+    border: 1.5px solid rgba(99, 102, 241, 0.25) !important;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.stTextInput input:focus,
+.stTextArea textarea:focus {
+    border-color: #6366f1 !important;
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.16) !important;
+}
+
+/* File uploader card */
+[data-testid="stFileUploader"] {
+    background: #fafbff;
+    border-radius: 14px;
+    padding: 0.75rem;
+    border: 1.5px dashed rgba(99, 102, 241, 0.45);
+}
+
+/* Chat messages card */
+[data-testid="stChatMessage"] {
+    background: rgba(255, 255, 255, 0.94);
+    border-radius: 16px;
+    padding: 0.9rem 1.15rem;
+    margin-bottom: 0.65rem;
+    border: 1px solid rgba(99, 102, 241, 0.18);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04);
+}
+
+/* Chat input bar */
+[data-testid="stChatInput"] {
+    border-radius: 16px !important;
+    box-shadow: 0 6px 22px rgba(79, 70, 229, 0.14) !important;
+}
+
+/* Sleek scrollbar */
+::-webkit-scrollbar {
+    width: 7px;
+}
+::-webkit-scrollbar-thumb {
+    background: rgba(99, 102, 241, 0.35);
+    border-radius: 999px;
+}
