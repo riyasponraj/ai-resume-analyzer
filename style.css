@@ -1,144 +1,348 @@
-/* Make top Streamlit header transparent */
+/* ==========================================
+   AI RESUME ANALYZER - COMPLETE STYLE
+   Modern Purple / Blue Dashboard
+   ========================================== */
+
+/* 1. Main Application */
+.stApp {
+    background: linear-gradient(
+        135deg,
+        #f3f6ff 0%,
+        #eef2ff 50%,
+        #faf5ff 100%
+    ) !important;
+    color: #1e293b !important;
+}
+
+/* 2. Header */
 [data-testid="stHeader"] {
     background: transparent !important;
 }
 
-/* Soft modern app background */
-.stApp {
-    background: linear-gradient(135deg, #f3f6ff 0%, #eaefff 45%, #fdf2ff 100%);
-}
-
-/* Page width & spacing */
+/* 3. Main Container */
 .block-container {
-    padding-top: 2.2rem;
-    padding-bottom: 4.5rem;
-    max-width: 1120px;
+    max-width: 1150px;
+    padding-top: 2rem;
+    padding-bottom: 4rem;
 }
 
-/* Main Title gradient */
+/* 4. Global Text Visibility */
+.stApp,
+.stApp p,
+.stApp span,
+.stApp label,
+.stApp li,
+.stApp div,
+.stApp small {
+    color: #1e293b;
+}
+
+/* 5. Main Heading */
 h1 {
-    background: linear-gradient(90deg, #4338ca, #7c3aed, #db2777);
+    background: linear-gradient(
+        90deg,
+        #4338ca,
+        #7c3aed,
+        #db2777
+    );
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     font-weight: 800 !important;
-    letter-spacing: -0.6px;
+    letter-spacing: -0.7px;
 }
 
-/* Hide Streamlit heading chain-link icon */
-h1 a, h2 a, h3 a {
-    display: none !important;
-}
-
-/* Stylish section headings */
+/* 6. Section Headings */
 h2 {
-    font-size: 1.18rem !important;
-    font-weight: 700 !important;
-    color: #1e1b4b !important;
+    color: #312e81 !important;
+    font-size: 1.4rem !important;
+    font-weight: 750 !important;
     border-left: 4px solid #6366f1;
-    padding-left: 10px;
-    margin-top: 0.4rem !important;
+    padding-left: 12px;
 }
 
-/* Floating glassmorphic cards for columns */
+h3 {
+    color: #4338ca !important;
+    font-weight: 700 !important;
+}
+
+/* 7. Paragraphs and Markdown */
+.stMarkdown p,
+.stMarkdown li {
+    color: #334155 !important;
+    line-height: 1.7;
+}
+
+.stCaption,
+[data-testid="stCaptionContainer"] {
+    color: #64748b !important;
+}
+
+/* 8. Column Cards */
 [data-testid="stColumn"] {
     background: rgba(255, 255, 255, 0.88);
     backdrop-filter: blur(12px);
-    padding: 1.5rem !important;
-    border-radius: 20px;
-    border: 1px solid rgba(99, 102, 241, 0.16);
-    box-shadow: 0 10px 28px rgba(79, 70, 229, 0.08);
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    padding: 1.2rem !important;
+    border-radius: 18px;
+    border: 1px solid #e0e7ff;
+    box-shadow: 0 8px 25px rgba(79, 70, 229, 0.08);
+    transition: 0.25s ease;
 }
 
 [data-testid="stColumn"]:hover {
-    box-shadow: 0 14px 34px rgba(79, 70, 229, 0.13);
+    box-shadow: 0 12px 30px rgba(79, 70, 229, 0.15);
 }
 
-/* ATS Score Metric card */
+/* 9. Metric Cards */
 [data-testid="stMetric"] {
-    background: linear-gradient(135deg, #eef2ff, #faf5ff);
-    padding: 1rem 1.2rem;
+    background: linear-gradient(
+        135deg,
+        #eef2ff,
+        #faf5ff
+    );
+    padding: 18px;
     border-radius: 16px;
-    border: 1px solid rgba(99, 102, 241, 0.25);
+    border: 1px solid #c7d2fe;
 }
 
-/* Gradient Progress Bar */
-[data-testid="stProgress"] > div > div > div > div {
-    background: linear-gradient(90deg, #4f46e5, #a855f7, #ec4899) !important;
-    border-radius: 999px !important;
+[data-testid="stMetricLabel"] {
+    color: #475569 !important;
 }
 
-/* Buttons - Gradient & hover lift */
-div.stButton > button {
-    background: linear-gradient(90deg, #4f46e5, #7c3aed, #9333ea);
-    color: white !important;
+[data-testid="stMetricValue"] {
+    color: #4338ca !important;
+    font-weight: 800 !important;
+}
+
+/* 10. Progress Bar */
+[data-testid="stProgress"] > div > div > div {
+    background: linear-gradient(
+        90deg,
+        #4f46e5,
+        #9333ea,
+        #ec4899
+    ) !important;
+    border-radius: 20px;
+}
+
+/* 11. Buttons */
+.stButton > button {
+    background: linear-gradient(
+        90deg,
+        #4f46e5,
+        #7c3aed
+    ) !important;
+    color: #ffffff !important;
     border: none !important;
-    border-radius: 14px !important;
-    font-weight: 600 !important;
-    padding: 0.7rem 1.5rem !important;
-    box-shadow: 0 6px 18px rgba(79, 70, 229, 0.28);
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    border-radius: 12px !important;
+    padding: 0.7rem 1.4rem !important;
+    font-weight: 700 !important;
+    transition: 0.25s ease;
+    box-shadow: 0 5px 15px rgba(79, 70, 229, 0.22);
 }
 
-div.stButton > button:hover {
+.stButton > button p,
+.stButton > button span {
+    color: #ffffff !important;
+}
+
+.stButton > button:hover {
     transform: translateY(-2px);
-    box-shadow: 0 10px 26px rgba(124, 58, 237, 0.42);
+    box-shadow: 0 9px 22px rgba(124, 58, 237, 0.3);
 }
 
-/* Download button */
-div.stDownloadButton > button {
-    background: linear-gradient(90deg, #059669, #10b981);
+/* 12. Download Button */
+.stDownloadButton > button {
+    background: linear-gradient(
+        90deg,
+        #059669,
+        #10b981
+    ) !important;
     color: white !important;
     border: none !important;
     border-radius: 12px !important;
-    font-weight: 600 !important;
-    box-shadow: 0 4px 14px rgba(16, 185, 129, 0.28);
+    font-weight: 700 !important;
 }
 
-/* Input boxes & text areas */
+.stDownloadButton > button p,
+.stDownloadButton > button span {
+    color: white !important;
+}
+
+/* 13. Text Inputs */
 .stTextInput input,
-.stTextArea textarea {
-    background-color: #ffffff !important;
-    border-radius: 12px !important;
-    border: 1.5px solid rgba(99, 102, 241, 0.25) !important;
-    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+.stTextArea textarea,
+.stNumberInput input {
+    background: #ffffff !important;
+    color: #1e293b !important;
+    border: 1.5px solid #c7d2fe !important;
+    border-radius: 11px !important;
+}
+
+.stTextInput input::placeholder,
+.stTextArea textarea::placeholder {
+    color: #94a3b8 !important;
 }
 
 .stTextInput input:focus,
 .stTextArea textarea:focus {
     border-color: #6366f1 !important;
-    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.16) !important;
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.15) !important;
 }
 
-/* File uploader card */
+/* 14. Select Boxes */
+.stSelectbox div[data-baseweb="select"],
+.stMultiSelect div[data-baseweb="select"] {
+    background: #ffffff !important;
+    color: #1e293b !important;
+    border-radius: 10px;
+}
+
+[data-baseweb="popover"],
+[data-baseweb="menu"],
+[data-baseweb="list"] {
+    background: #ffffff !important;
+}
+
+[data-baseweb="menu"] *,
+[data-baseweb="list"] * {
+    color: #1e293b !important;
+}
+
+/* 15. File Uploader */
 [data-testid="stFileUploader"] {
-    background: #fafbff;
-    border-radius: 14px;
-    padding: 0.75rem;
-    border: 1.5px dashed rgba(99, 102, 241, 0.45);
-}
-
-/* Chat messages card */
-[data-testid="stChatMessage"] {
-    background: rgba(255, 255, 255, 0.94);
-    border-radius: 16px;
-    padding: 0.9rem 1.15rem;
-    margin-bottom: 0.65rem;
-    border: 1px solid rgba(99, 102, 241, 0.18);
-    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04);
-}
-
-/* Chat input bar */
-[data-testid="stChatInput"] {
+    background: #ffffff !important;
+    border: 2px dashed #818cf8 !important;
     border-radius: 16px !important;
-    box-shadow: 0 6px 22px rgba(79, 70, 229, 0.14) !important;
+    padding: 15px !important;
 }
 
-/* Sleek scrollbar */
+[data-testid="stFileUploader"] * {
+    color: #334155 !important;
+}
+
+/* 16. Tabs */
+.stTabs [data-baseweb="tab"] {
+    color: #475569 !important;
+    font-weight: 600;
+}
+
+.stTabs [aria-selected="true"] {
+    color: #4f46e5 !important;
+    border-bottom-color: #6366f1 !important;
+}
+
+/* 17. Expanders */
+[data-testid="stExpander"] {
+    background: #ffffff !important;
+    border: 1px solid #e0e7ff !important;
+    border-radius: 13px !important;
+}
+
+[data-testid="stExpander"] summary {
+    color: #312e81 !important;
+    font-weight: 650;
+}
+
+/* 18. Dataframes and Tables */
+[data-testid="stDataFrame"],
+[data-testid="stTable"] {
+    background: #ffffff !important;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* 19. Alerts and Notifications */
+[data-testid="stAlert"] {
+    border-radius: 12px !important;
+}
+
+[data-testid="stAlert"] p {
+    color: #334155 !important;
+}
+
+/* 20. Sidebar */
+[data-testid="stSidebar"] {
+    background: linear-gradient(
+        180deg,
+        #eef2ff,
+        #f5f3ff
+    ) !important;
+    border-right: 1px solid #e0e7ff;
+}
+
+[data-testid="stSidebar"] * {
+    color: #312e81;
+}
+
+/* 21. Chat Messages */
+[data-testid="stChatMessage"] {
+    background: #ffffff !important;
+    border: 1px solid #e0e7ff;
+    border-radius: 15px;
+    padding: 14px;
+    margin-bottom: 10px;
+}
+
+[data-testid="stChatMessage"] p {
+    color: #334155 !important;
+}
+
+/* 22. Chat Input */
+[data-testid="stChatInput"] {
+    background: #ffffff !important;
+    border-radius: 14px !important;
+}
+
+/* 23. Links */
+.stApp a {
+    color: #4f46e5 !important;
+    font-weight: 600;
+}
+
+/* 24. Checkboxes and Radio Buttons */
+.stCheckbox label,
+.stRadio label {
+    color: #334155 !important;
+}
+
+/* 25. Horizontal Dividers */
+hr {
+    border-color: #c7d2fe !important;
+}
+
+/* 26. Scrollbar */
 ::-webkit-scrollbar {
     width: 7px;
 }
+
 ::-webkit-scrollbar-thumb {
-    background: rgba(99, 102, 241, 0.35);
-    border-radius: 999px;
+    background: #818cf8;
+    border-radius: 20px;
+}
+
+::-webkit-scrollbar-track {
+    background: #eef2ff;
+}
+
+/* 27. Responsive Mobile Design */
+@media screen and (max-width: 768px) {
+    .block-container {
+        padding: 1rem 1rem 3rem 1rem;
+    }
+
+    h1 {
+        font-size: 1.8rem !important;
+    }
+
+    h2 {
+        font-size: 1.2rem !important;
+    }
+
+    [data-testid="stColumn"] {
+        padding: 0.8rem !important;
+    }
+
+    .stButton > button {
+        width: 100%;
+    }
 }
